@@ -325,18 +325,6 @@
       "updated_at": "2026-11-27T10:09:19.400Z"
     },
     {
-      "id": "0b75bfea-6eb3-4892-8d15-4b63b4f7ee8a",
-      "name": "Gril angin (MV)",
-      "size": "-",
-      "category": "Finising",
-      "warehouse": "Gudang 2",
-      "rack": "1A",
-      "stock": 6,
-      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/0b75bfea-6eb3-4892-8d15-4b63b4f7ee8a-1795774036704.jpeg",
-      "created_at": "2026-11-27T10:07:17.699Z",
-      "updated_at": "2026-11-27T10:09:29.264Z"
-    },
-    {
       "id": "1e2041ad-0b3a-443a-aaf3-5e715252c860",
       "name": "Vakum",
       "size": "-",
@@ -8812,6 +8800,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "91e4eae1-bbe7-453a-84b5-78711446040f",
+      "item_id": "0b75bfea-6eb3-4892-8d15-4b63b4f7ee8a",
+      "item_name": "Gril angin (MV)",
+      "action": "DELETE_ITEM",
+      "quantity": 6,
+      "warehouse": "Gudang 2",
+      "timestamp": "2026-11-30T09:30:41.003Z"
+    },
     {
       "id": "9c852928-bb66-478c-9331-86e678dc6e56",
       "item_id": "d2106b1e-6a37-4ba4-b2f6-02ba49930064",
