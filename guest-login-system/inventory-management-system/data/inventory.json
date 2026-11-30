@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "fd3a2a9f-faa4-4454-8ad7-e279619a6fb7",
+      "name": "Baja ringan u",
+      "size": "-",
+      "category": "Finising",
+      "warehouse": "Gudang 1",
+      "rack": "Sepatan 1A",
+      "stock": 7,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/fd3a2a9f-faa4-4454-8ad7-e279619a6fb7-1796027611890.jpeg",
+      "created_at": "2026-11-30T08:33:32.812Z",
+      "updated_at": "2026-11-30T08:33:32.812Z"
+    },
+    {
       "id": "60385411-6bda-445f-addd-21a9e9beb75c",
       "name": "Listpang grc",
       "size": "-",
@@ -8716,6 +8728,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "96a6be5f-55f2-4fe9-ada0-aeb632ea2e10",
+      "item_id": "fd3a2a9f-faa4-4454-8ad7-e279619a6fb7",
+      "item_name": "Baja ringan u",
+      "action": "ADD_ITEM",
+      "quantity": 7,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-11-30T08:33:32.812Z"
+    },
     {
       "id": "d0dbcb99-d7a4-4e37-a68d-705a57ceb005",
       "item_id": "60385411-6bda-445f-addd-21a9e9beb75c",
