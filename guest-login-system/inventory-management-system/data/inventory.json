@@ -8162,9 +8162,10 @@
       "category": "Cat",
       "warehouse": "Gudang 1",
       "rack": "-",
-      "stock": 1,
+      "stock": 0,
       "photo": "https://nq0tnf1lslykurje.public.blob.vercel-storage.com/inventory/photos/5455fc2c-5f4b-404d-b3dd-d2890344c576.jpeg",
-      "createdAt": "2026-09-13T09:29:01.148Z"
+      "createdAt": "2026-09-13T09:29:01.148Z",
+      "updated_at": "2026-11-30T07:35:18.030Z"
     },
     {
       "id": "874c065b-2dec-4474-897b-a06aec5f040a",
@@ -8595,6 +8596,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "26959542-eff8-4489-9129-fb3dc1611dc3",
+      "item_id": "5455fc2c-5f4b-404d-b3dd-d2890344c576",
+      "item_name": "aquaproof  (abu muda 062 | kecil)",
+      "action": "STOCK_OUT",
+      "quantity": 1,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-11-30T07:35:18.030Z"
+    },
     {
       "id": "9e020145-8839-4b2b-ac4f-958eb3160146",
       "item_id": "0a3f4170-1c0a-4126-a749-c642b071521d",
