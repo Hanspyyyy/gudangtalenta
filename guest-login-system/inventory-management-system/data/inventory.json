@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "acd3613a-caee-46ce-8394-5c7fbf8d3ecf",
+      "name": "Penutup Kabel stainless",
+      "size": "3 mtr x 7 cm",
+      "category": "AC",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 3,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/acd3613a-caee-46ce-8394-5c7fbf8d3ecf-1796031697364.jpeg",
+      "created_at": "2026-11-30T09:41:38.396Z",
+      "updated_at": "2026-11-30T09:41:38.396Z"
+    },
+    {
       "id": "b167c66f-b7b9-4ac6-b6ad-1067528a1b8c",
       "name": "Penutup Kabel PVC kotak",
       "size": "2,85 mtr",
@@ -8837,6 +8849,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "5d0a59df-7074-4a7d-b937-1e3b4e85f4fb",
+      "item_id": "acd3613a-caee-46ce-8394-5c7fbf8d3ecf",
+      "item_name": "Penutup Kabel stainless",
+      "action": "ADD_ITEM",
+      "quantity": 3,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-11-30T09:41:38.396Z"
+    },
     {
       "id": "c5b5f5f8-19b2-425f-b760-114789560ae4",
       "item_id": "b167c66f-b7b9-4ac6-b6ad-1067528a1b8c",
