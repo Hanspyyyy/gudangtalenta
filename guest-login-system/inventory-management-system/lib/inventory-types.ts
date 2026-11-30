@@ -33,7 +33,7 @@ export type InventoryData = {
 
 export type MutationResult = { ok: true } | { ok: false; error: string }
 
-export const WAREHOUSES = ['Gudang 1', 'Gudang 2', 'Ruang Meet'] as const
+export const WAREHOUSES = ['Gudang 1', 'Gudang 2', 'Ruang Meet', 'Gudang Sepatan'] as const
 
 export function normalizeWarehouse(warehouse: string) {
   if (typeof warehouse !== 'string') return 'Gudang 1'
