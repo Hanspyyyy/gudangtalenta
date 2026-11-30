@@ -199,10 +199,10 @@
       "category": "Veneer",
       "warehouse": "Gudang 1",
       "rack": "-",
-      "stock": 19,
+      "stock": 20,
       "photo_url": "",
       "created_at": "2026-11-24T02:16:27.140Z",
-      "updated_at": "2026-11-24T02:16:54.306Z"
+      "updated_at": "2026-11-30T07:15:31.016Z"
     },
     {
       "id": "9ae2a90f-0624-43b1-b203-8356bd450cab",
@@ -8595,6 +8595,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "9e020145-8839-4b2b-ac4f-958eb3160146",
+      "item_id": "0a3f4170-1c0a-4126-a749-c642b071521d",
+      "item_name": "Veneer Mocha Brussel",
+      "action": "STOCK_IN",
+      "quantity": 1,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-11-30T07:15:31.016Z"
+    },
     {
       "id": "ccb04ec4-6e10-46ff-9961-3e320d553215",
       "item_id": "86df7954-46ea-40fa-bf6a-5731c34cb76c",
