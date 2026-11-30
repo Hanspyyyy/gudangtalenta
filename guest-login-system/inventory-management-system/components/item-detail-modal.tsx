@@ -4,6 +4,7 @@ import { useState } from 'react'
 import { X, Trash2, PackagePlus, PackageMinus, Check, MessageCircle, Pencil, Maximize2 } from 'lucide-react'
 import { ProductImage } from '@/components/product-image'
 import { adjustItemStock, deleteItem, updateItemDetails, updateItemName, updateItemRack, type LocalItem } from '@/lib/inventory-client'
+import { WAREHOUSES } from '@/lib/inventory-types'
 import { toast } from 'sonner'
 
 type Mode = 'in' | 'out' | null
@@ -125,14 +126,31 @@ export function ItemDetailModal({ item, isAdmin, onClose }: { item: LocalItem | 
       return (
         <div className="rounded-xl bg-secondary/60 p-3">
           <label htmlFor={`edit-item-${field}`} className="text-xs text-muted-foreground">{label}</label>
-          <input
-            id={`edit-item-${field}`}
-            type="text"
-            autoFocus
-            value={editValue}
-            onChange={(event) => setEditValue(event.target.value)}
-            className="mt-1 h-9 w-full rounded-lg border border-input bg-background px-2 text-sm font-medium outline-none focus-visible:ring-2"
-          />
+          {field === 'warehouse' ? (
+            <select
+              id={`edit-item-${field}`}
+              autoFocus
+              value={editValue}
+              onChange={(event) => setEditValue(event.target.value)}
+              className="mt-1 h-9 w-full rounded-lg border border-input bg-background px-2 text-sm font-medium outline-none focus-visible:ring-2"
+            >
+              {!WAREHOUSES.some((name) => name === editValue) && editValue && (
+                <option value={editValue}>{editValue}</option>
+              )}
+              {WAREHOUSES.map((name) => (
+                <option key={name} value={name}>{name}</option>
+              ))}
+            </select>
+          ) : (
+            <input
+              id={`edit-item-${field}`}
+              type="text"
+              autoFocus
+              value={editValue}
+              onChange={(event) => setEditValue(event.target.value)}
+              className="mt-1 h-9 w-full rounded-lg border border-input bg-background px-2 text-sm font-medium outline-none focus-visible:ring-2"
+            />
+          )}
           <div className="mt-2 flex gap-2">
             <button type="button" onClick={() => setEditingField(null)} disabled={busy} className="h-8 flex-1 rounded-lg border bg-card text-xs font-medium hover:bg-secondary disabled:opacity-60">Batal</button>
             <button type="button" onClick={saveDetailField} disabled={busy} className="h-8 flex-1 rounded-lg bg-primary text-xs font-medium text-primary-foreground disabled:opacity-60">Simpan</button>
