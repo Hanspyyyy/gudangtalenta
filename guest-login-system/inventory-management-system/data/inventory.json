@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "53166d3f-40f8-4361-bed5-e6a90efa161e",
+      "name": "celling tee",
+      "size": "1,5 mtr",
+      "category": "Celling",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/53166d3f-40f8-4361-bed5-e6a90efa161e-1796031977232.jpeg",
+      "created_at": "2026-11-30T09:46:18.249Z",
+      "updated_at": "2026-11-30T09:46:18.249Z"
+    },
+    {
       "id": "b9efc770-3685-41a7-b149-4ee7f7584776",
       "name": "celling tee",
       "size": "3,10 mtr",
@@ -8873,6 +8885,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "a3ac71dd-2f93-41dd-a7d2-3594f47b48d4",
+      "item_id": "53166d3f-40f8-4361-bed5-e6a90efa161e",
+      "item_name": "celling tee",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-11-30T09:46:18.249Z"
+    },
     {
       "id": "68ed70d5-0810-4591-ad00-1724173742cb",
       "item_id": "b9efc770-3685-41a7-b149-4ee7f7584776",
