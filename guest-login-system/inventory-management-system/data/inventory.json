@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "76ea9e41-5530-400e-8e62-2f5959c8a01a",
+      "name": "Gril Ac 2,10 mtr x 12 cm",
+      "size": "2,10 mtr x 12 cm",
+      "category": "AC",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 2,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/76ea9e41-5530-400e-8e62-2f5959c8a01a-1796031541863.jpeg",
+      "created_at": "2026-11-30T09:39:03.079Z",
+      "updated_at": "2026-11-30T09:39:03.079Z"
+    },
+    {
       "id": "c5d30b47-ec8d-46d1-ac0a-a44f3551c8c0",
       "name": "Gril Ac 62 cm x 12 cm",
       "size": "62 cm x 12 cm",
@@ -8813,6 +8825,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "b3a57745-65d2-443f-a582-ba7320f2a1cc",
+      "item_id": "76ea9e41-5530-400e-8e62-2f5959c8a01a",
+      "item_name": "Gril Ac 2,10 mtr x 12 cm",
+      "action": "ADD_ITEM",
+      "quantity": 2,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-11-30T09:39:03.079Z"
+    },
     {
       "id": "2651b295-9efb-42bc-b429-8704984f74f9",
       "item_id": "c5d30b47-ec8d-46d1-ac0a-a44f3551c8c0",
