@@ -8710,17 +8710,6 @@
       "createdAt": "2026-09-04T07:02:19.000Z"
     },
     {
-      "id": "61a0a67e-e761-4d5a-9c0d-fa414adbb727",
-      "name": "Bak mandi",
-      "size": "186x120cm",
-      "category": "Kamar mandi",
-      "warehouse": "Gudang 2",
-      "rack": "-",
-      "stock": 1,
-      "photo": "https://nq0tnf1lslykurje.public.blob.vercel-storage.com/inventory/photos/61a0a67e-e761-4d5a-9c0d-fa414adbb727.jpeg",
-      "createdAt": "2026-09-04T06:55:23.830Z"
-    },
-    {
       "id": "1301a27c-8cfd-445d-8561-a766a1237a46",
       "name": "Papan kayu( potongan potongan random)",
       "size": "L:15cm  P : -",
@@ -8788,6 +8777,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "a9a76683-65e8-4d22-9cba-95d8fd584319",
+      "item_id": "61a0a67e-e761-4d5a-9c0d-fa414adbb727",
+      "item_name": "Bak mandi",
+      "action": "DELETE_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang 2",
+      "timestamp": "2026-11-30T09:31:38.735Z"
+    },
     {
       "id": "744ed7f6-bed6-4f8f-8709-7853070c2e3f",
       "item_id": "de166e3f-6168-4355-b062-31eff2806779",
