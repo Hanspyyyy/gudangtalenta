@@ -2845,18 +2845,6 @@
       "updated_at": "2026-11-13T02:21:26.697Z"
     },
     {
-      "id": "d2106b1e-6a37-4ba4-b2f6-02ba49930064",
-      "name": "Hollo besi besar",
-      "size": "10x10x201",
-      "category": "Material Struktur",
-      "warehouse": "Gudang 2",
-      "rack": "2C",
-      "stock": 0,
-      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/d2106b1e-6a37-4ba4-b2f6-02ba49930064-1794197415253.jpeg",
-      "created_at": "2026-11-09T04:10:16.345Z",
-      "updated_at": "2026-11-13T07:47:45.510Z"
-    },
-    {
       "id": "de166e3f-6168-4355-b062-31eff2806779",
       "name": "Hollo besi besar",
       "size": "10x10x250",
@@ -8824,6 +8812,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "9c852928-bb66-478c-9331-86e678dc6e56",
+      "item_id": "d2106b1e-6a37-4ba4-b2f6-02ba49930064",
+      "item_name": "Hollo besi besar",
+      "action": "DELETE_ITEM",
+      "quantity": 0,
+      "warehouse": "Gudang 2",
+      "timestamp": "2026-11-30T09:30:29.529Z"
+    },
     {
       "id": "6d87e8df-b6af-4b2f-b48c-28b3c889e2c3",
       "item_id": "60ad57ee-8cbf-4ffb-9ed0-ff66e0ee1101",
