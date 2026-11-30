@@ -7219,10 +7219,10 @@
       "category": "Veneer tebal",
       "warehouse": "Gudang 1",
       "rack": "1A | 7 | NO 2",
-      "stock": 13,
+      "stock": 0,
       "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/3cba5e0d-a078-4e7a-8fc9-6f97c754be25-1792212298380.jpeg",
       "created_at": "2026-10-17T04:44:59.177Z",
-      "updated_at": "2026-10-19T08:44:35.583Z"
+      "updated_at": "2026-11-30T06:56:51.859Z"
     },
     {
       "id": "8137bc34-8c2e-427c-bf3c-84e026f08fcf",
@@ -8559,6 +8559,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "22aed053-4fb1-47e1-87cb-5352bb44e515",
+      "item_id": "3cba5e0d-a078-4e7a-8fc9-6f97c754be25",
+      "item_name": "Veneer valencia walnut (3mm)",
+      "action": "STOCK_OUT",
+      "quantity": 13,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-11-30T06:56:51.859Z"
+    },
     {
       "id": "977d5431-aa40-4488-a9f9-b5af4939fff0",
       "item_id": "bac07809-e651-49e7-a8f7-f0dd0d08e5a0",
