@@ -1,7 +1,7 @@
 'use client'
 import { FormEvent, useState } from 'react'
 import { useRouter } from 'next/navigation'
-import { ArrowLeft, Camera, Save } from 'lucide-react'
+import { ArrowLeft, Camera, Save, Upload } from 'lucide-react'
 import Link from 'next/link'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
@@ -92,23 +92,26 @@ export default function TambahBarangPage() {
         </div>
       </div>
       <form onSubmit={handleSubmit} className="flex flex-col gap-5 rounded-2xl border bg-card p-4 shadow-sm">
-        <div className="grid gap-2">
-          <Label htmlFor="photo">Foto Barang</Label>
-          <label
-            htmlFor="photo"
-            className="flex min-h-28 cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border border-dashed bg-muted/40 px-4 py-5 text-center"
-          >
-            {preview ? (
-              <img src={preview || '/placeholder.svg'} alt="Pratinjau barang" className="max-h-40 rounded-lg object-contain" />
-            ) : (
-              <>
-                <Camera className="size-6 text-muted-foreground" aria-hidden="true" />
-                <span className="text-sm font-medium">Ambil foto atau unggah gambar</span>
-                <span className="text-xs text-muted-foreground">JPG, PNG hingga 10 MB</span>
-              </>
-            )}
-          </label>
-          <Input id="photo" name="photo" type="file" accept="image/*" capture="environment" onChange={handlePhoto} className="sr-only" />
+        <div className="grid gap-2" role="group" aria-labelledby="photo-field-label">
+          <p id="photo-field-label" className="text-sm font-medium leading-none">Foto Barang</p>
+          {preview && (
+            <div className="flex justify-center rounded-xl border bg-muted/40 p-3">
+              <img src={preview} alt="Pratinjau barang" className="max-h-40 rounded-lg object-contain" />
+            </div>
+          )}
+          <div className="grid grid-cols-2 gap-3">
+            <label className="flex min-h-24 cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border border-dashed bg-muted/40 px-3 py-4 text-center transition-colors hover:bg-muted focus-within:ring-2 focus-within:ring-ring focus-within:ring-offset-2">
+              <Camera className="size-6 text-muted-foreground" aria-hidden="true" />
+              <span className="text-sm font-medium">Ambil Foto</span>
+              <Input id="photo-camera" name="photo" type="file" accept="image/jpeg,image/png" capture="environment" onChange={handlePhoto} className="sr-only" />
+            </label>
+            <label className="flex min-h-24 cursor-pointer flex-col items-center justify-center gap-2 rounded-xl border border-dashed bg-muted/40 px-3 py-4 text-center transition-colors hover:bg-muted focus-within:ring-2 focus-within:ring-ring focus-within:ring-offset-2">
+              <Upload className="size-6 text-muted-foreground" aria-hidden="true" />
+              <span className="text-sm font-medium">Unggah Foto</span>
+              <Input id="photo-upload" name="photo" type="file" accept="image/jpeg,image/png" onChange={handlePhoto} className="sr-only" />
+            </label>
+          </div>
+          <span className="text-xs text-muted-foreground">JPG, PNG hingga 10 MB</span>
         </div>
         <div className="grid gap-2">
           <Label htmlFor="name">Nama Barang</Label>
