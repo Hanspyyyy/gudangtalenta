@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "15887b8a-2643-4590-b70b-edde85303ce7",
+      "name": "Stopkran cabang 1 (pondok indah)",
+      "size": "-",
+      "category": "Plumbing fitting",
+      "warehouse": "Gudang 1",
+      "rack": "1A | 5 | NO 3",
+      "stock": 15,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/15887b8a-2643-4590-b70b-edde85303ce7-1796022532466.jpeg",
+      "created_at": "2026-11-30T07:08:53.346Z",
+      "updated_at": "2026-11-30T07:08:53.346Z"
+    },
+    {
       "id": "945a4618-8966-4088-9a14-2a450cd1094f",
       "name": "Valencia walnut",
       "size": "240x120",
@@ -8571,6 +8583,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "330fff5f-e9dc-4195-a449-d8ce8e7613e4",
+      "item_id": "15887b8a-2643-4590-b70b-edde85303ce7",
+      "item_name": "Stopkran cabang 1 (pondok indah)",
+      "action": "ADD_ITEM",
+      "quantity": 15,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-11-30T07:08:53.346Z"
+    },
     {
       "id": "446142f8-c1de-4bcc-9ae2-1312a7edd391",
       "item_id": "700297aa-a4cc-4f8f-ac41-e4d5d6cb9e27",
