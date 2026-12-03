@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "67aa7af9-9603-4c32-9ca6-6fec51fd806c",
+      "name": "List Alumunium",
+      "size": "-",
+      "category": "Almu",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 17,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/67aa7af9-9603-4c32-9ca6-6fec51fd806c-1796270935016.jpeg",
+      "created_at": "2026-12-03T04:08:56.098Z",
+      "updated_at": "2026-12-03T04:08:56.098Z"
+    },
+    {
       "id": "a7cc8074-a72c-4a60-af39-bafdef32bedf",
       "name": "Dekin PVC",
       "size": "2.95 mtr 2",
@@ -8981,6 +8993,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "d97edc9c-83b9-4bee-866f-efa6f3b46e97",
+      "item_id": "67aa7af9-9603-4c32-9ca6-6fec51fd806c",
+      "item_name": "List Alumunium",
+      "action": "ADD_ITEM",
+      "quantity": 17,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-03T04:08:56.098Z"
+    },
     {
       "id": "6c3dda71-e2e4-443f-a04b-078e089b5b66",
       "item_id": "a7cc8074-a72c-4a60-af39-bafdef32bedf",
