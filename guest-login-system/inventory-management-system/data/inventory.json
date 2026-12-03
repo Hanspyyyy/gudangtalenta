@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "df6a07ed-41d0-4ebe-b3b0-95f552852d2e",
+      "name": "Tralis pagar",
+      "size": "-",
+      "category": "Besi",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 8,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/df6a07ed-41d0-4ebe-b3b0-95f552852d2e-1796270507822.jpeg",
+      "created_at": "2026-12-03T04:01:48.859Z",
+      "updated_at": "2026-12-03T04:01:48.859Z"
+    },
+    {
       "id": "0adea28b-68a0-404d-9a8b-e9fccb7d824e",
       "name": "Plafond PVC",
       "size": "-",
@@ -8909,6 +8921,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "ad74f707-7a0b-41bd-a09b-11201c3f4b2d",
+      "item_id": "df6a07ed-41d0-4ebe-b3b0-95f552852d2e",
+      "item_name": "Tralis pagar",
+      "action": "ADD_ITEM",
+      "quantity": 8,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-03T04:01:48.859Z"
+    },
     {
       "id": "bd689eca-edb4-4480-9879-c37e53ed0500",
       "item_id": "80e0c2dc-13c8-480b-834f-3a721045aa08",
