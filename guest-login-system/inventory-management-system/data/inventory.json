@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "07460f6d-5c09-4757-9deb-7c821a5c3ed0",
+      "name": "18 Penahan Plafon AC panjang",
+      "size": "-",
+      "category": "-",
+      "warehouse": "Gudang Sepatan",
+      "rack": "-",
+      "stock": 28,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/07460f6d-5c09-4757-9deb-7c821a5c3ed0-1796271003880.jpeg",
+      "created_at": "2026-12-03T04:10:05.046Z",
+      "updated_at": "2026-12-03T04:10:05.046Z"
+    },
+    {
       "id": "67aa7af9-9603-4c32-9ca6-6fec51fd806c",
       "name": "List Alumunium",
       "size": "-",
@@ -8993,6 +9005,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "4851deb3-5b53-4f77-944b-4a472ee7c5ff",
+      "item_id": "07460f6d-5c09-4757-9deb-7c821a5c3ed0",
+      "item_name": "18 Penahan Plafon AC panjang",
+      "action": "ADD_ITEM",
+      "quantity": 28,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-03T04:10:05.046Z"
+    },
     {
       "id": "d97edc9c-83b9-4bee-866f-efa6f3b46e97",
       "item_id": "67aa7af9-9603-4c32-9ca6-6fec51fd806c",
