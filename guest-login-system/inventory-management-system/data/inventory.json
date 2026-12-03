@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "425eec97-4de3-4076-a2fa-971c4f60df2e",
+      "name": "Kusen tralis kusen pintu",
+      "size": "-",
+      "category": "Besi",
+      "warehouse": "Gudang Sepatan",
+      "rack": "-",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/425eec97-4de3-4076-a2fa-971c4f60df2e-1796270643305.jpeg",
+      "created_at": "2026-12-03T04:04:04.297Z",
+      "updated_at": "2026-12-03T04:04:04.297Z"
+    },
+    {
       "id": "296b8d7a-f0b0-4c6a-9142-4bbf9afe3fba",
       "name": "Tralis pintu besi",
       "size": "-",
@@ -8945,6 +8957,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "4eb0b3ae-f5dc-43ae-bfb3-d72c549972d6",
+      "item_id": "425eec97-4de3-4076-a2fa-971c4f60df2e",
+      "item_name": "Kusen tralis kusen pintu",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-03T04:04:04.297Z"
+    },
     {
       "id": "daa29491-6fa8-467f-966e-4a6762bdd527",
       "item_id": "296b8d7a-f0b0-4c6a-9142-4bbf9afe3fba",
