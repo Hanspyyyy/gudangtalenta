@@ -595,10 +595,10 @@
       "category": "Veneer tebal",
       "warehouse": "Gudang 1",
       "rack": "1A",
-      "stock": 4,
+      "stock": 3,
       "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/56340e0f-d489-464e-9941-63279f5a8f79-1795685663488.jpeg",
       "created_at": "2026-11-26T09:34:24.444Z",
-      "updated_at": "2026-11-26T09:34:24.444Z"
+      "updated_at": "2026-12-07T06:37:36.867Z"
     },
     {
       "id": "bd82bd4a-55a3-43c2-833f-6df4a903e587",
@@ -9017,6 +9017,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "00979d83-a6ee-43e1-9519-0138eb871a0d",
+      "item_id": "56340e0f-d489-464e-9941-63279f5a8f79",
+      "item_name": "Veneer White oak yang di bawa bg abudin",
+      "action": "STOCK_OUT",
+      "quantity": 1,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-12-07T06:37:36.867Z"
+    },
     {
       "id": "20ece154-2be0-41ff-872d-2b26754edbc6",
       "item_id": "8531e759-e663-4fb5-a6d7-5dd74073e576",
