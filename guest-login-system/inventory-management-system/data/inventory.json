@@ -5755,10 +5755,10 @@
       "category": "Pipa",
       "warehouse": "Gudang 1",
       "rack": "1A | 5 | NO 3",
-      "stock": 14,
+      "stock": 8,
       "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/8531e759-e663-4fb5-a6d7-5dd74073e576-1792721789692.jpeg",
       "created_at": "2026-10-23T02:16:30.682Z",
-      "updated_at": "2026-11-12T10:02:49.782Z"
+      "updated_at": "2026-12-07T06:20:03.650Z"
     },
     {
       "id": "94a9a4da-5422-4aad-9973-c2d5e17adb8c",
@@ -9017,6 +9017,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "20ece154-2be0-41ff-872d-2b26754edbc6",
+      "item_id": "8531e759-e663-4fb5-a6d7-5dd74073e576",
+      "item_name": "KNEE PVC (1)",
+      "action": "STOCK_OUT",
+      "quantity": 6,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-12-07T06:20:03.650Z"
+    },
     {
       "id": "9fc037d8-38a4-4083-add4-4c72bb081cd5",
       "item_id": "81f0099f-9a8c-4862-857c-7c94ed8d2e13",
