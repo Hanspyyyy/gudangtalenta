@@ -7843,10 +7843,10 @@
       "category": "Scafolding",
       "warehouse": "Gudang 1",
       "rack": "1A |  |",
-      "stock": 8,
+      "stock": 0,
       "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/700297aa-a4cc-4f8f-ac41-e4d5d6cb9e27-1792050329190.jpeg",
       "created_at": "2026-10-15T07:45:30.192Z",
-      "updated_at": "2026-11-30T07:06:03.416Z"
+      "updated_at": "2026-12-17T01:31:51.011Z"
     },
     {
       "id": "a001b0ea-1f4b-4c53-aa57-9ccd98cb2de9",
@@ -9017,6 +9017,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "149f0d1c-36cd-45cc-9c0d-10540f20c198",
+      "item_id": "700297aa-a4cc-4f8f-ac41-e4d5d6cb9e27",
+      "item_name": "Roda scafolding",
+      "action": "STOCK_OUT",
+      "quantity": 8,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-12-17T01:31:51.012Z"
+    },
     {
       "id": "1e454f88-7820-4b39-970a-77baa4f271ee",
       "item_id": "ec8c101b-fa5b-4847-a280-892c6b20399d",
