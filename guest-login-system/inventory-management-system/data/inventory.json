@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "4aee1525-46b6-450b-b7a8-c5ab9f3edb96",
+      "name": "Pail cat ini adalah Puffin Art Stone (kemasan 20 Kg Set), cat dekoratif bertekstur nuansa batu alam dari merek Puffin Paint.",
+      "size": "1kg",
+      "category": "Puffin",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 4,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/4aee1525-46b6-450b-b7a8-c5ab9f3edb96-1798006855958.jpeg",
+      "created_at": "2026-12-23T06:20:57.389Z",
+      "updated_at": "2026-12-23T06:20:57.389Z"
+    },
+    {
       "id": "2fd09b89-4aa7-43c5-a31c-e980f6c63ec5",
       "name": "19 Penahan Plafon AC pendek",
       "size": "-",
@@ -9017,6 +9029,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "7ac11563-0191-45d0-a5f2-3443a186f158",
+      "item_id": "4aee1525-46b6-450b-b7a8-c5ab9f3edb96",
+      "item_name": "Pail cat ini adalah Puffin Art Stone (kemasan 20 Kg Set), cat dekoratif bertekstur nuansa batu alam dari merek Puffin Paint.",
+      "action": "ADD_ITEM",
+      "quantity": 4,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:20:57.389Z"
+    },
     {
       "id": "50e93e9c-0ecc-49f6-8f0d-11f05165a05e",
       "item_id": "bac07809-e651-49e7-a8f7-f0dd0d08e5a0",
