@@ -7603,10 +7603,10 @@
       "category": "WS",
       "warehouse": "Gudang 1",
       "rack": "1A",
-      "stock": 114,
+      "stock": 94,
       "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/bac07809-e651-49e7-a8f7-f0dd0d08e5a0-1792213549503.jpeg",
       "created_at": "2026-10-17T05:05:50.432Z",
-      "updated_at": "2026-12-14T09:51:48.886Z"
+      "updated_at": "2026-12-23T04:02:22.071Z"
     },
     {
       "id": "ec8c101b-fa5b-4847-a280-892c6b20399d",
@@ -9017,6 +9017,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "d6baf3b8-a5d9-4d93-a342-43085684c450",
+      "item_id": "bac07809-e651-49e7-a8f7-f0dd0d08e5a0",
+      "item_name": "Engsel lurus",
+      "action": "STOCK_OUT",
+      "quantity": 20,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-12-23T04:02:22.071Z"
+    },
     {
       "id": "149f0d1c-36cd-45cc-9c0d-10540f20c198",
       "item_id": "700297aa-a4cc-4f8f-ac41-e4d5d6cb9e27",
