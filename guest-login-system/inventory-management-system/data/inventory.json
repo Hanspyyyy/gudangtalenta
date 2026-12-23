@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1d5073fa-51d2-4698-a566-ee438384d7fb",
+      "name": "Dulux pentalite 1922A AB Pink  ⅓",
+      "size": "⅓ pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/1d5073fa-51d2-4698-a566-ee438384d7fb-1798008135993.jpeg",
+      "created_at": "2026-12-23T06:42:17.122Z",
+      "updated_at": "2026-12-23T06:42:17.122Z"
+    },
+    {
       "id": "0ef1fd2d-6d54-4410-b7ed-0675da7ed020",
       "name": "Flintkote",
       "size": "1 pail",
@@ -9101,6 +9113,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "66314ce2-3651-46f7-bd39-0e4dd446bf6f",
+      "item_id": "1d5073fa-51d2-4698-a566-ee438384d7fb",
+      "item_name": "Dulux pentalite 1922A AB Pink  ⅓",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:42:17.122Z"
+    },
     {
       "id": "bee94b2e-fc37-4775-b015-7850931cc53c",
       "item_id": "0ef1fd2d-6d54-4410-b7ed-0675da7ed020",
