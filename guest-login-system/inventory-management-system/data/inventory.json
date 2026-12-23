@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "daa59017-70cf-46cc-9590-7848482226c5",
+      "name": "Cat kaleng item",
+      "size": "⅓ pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/daa59017-70cf-46cc-9590-7848482226c5-1798008628682.jpeg",
+      "created_at": "2026-12-23T06:50:29.911Z",
+      "updated_at": "2026-12-23T06:50:29.911Z"
+    },
+    {
       "id": "a9926d7d-75ab-47f6-b7e8-71656503b131",
       "name": "Propan  1 pail",
       "size": "1 pail",
@@ -9221,6 +9233,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "afa1fe8e-4e61-4083-9b3d-ec127905cbfc",
+      "item_id": "daa59017-70cf-46cc-9590-7848482226c5",
+      "item_name": "Cat kaleng item",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:50:29.911Z"
+    },
     {
       "id": "6b460b27-d5ff-4686-a360-72a1cffbc0ae",
       "item_id": "a9926d7d-75ab-47f6-b7e8-71656503b131",
