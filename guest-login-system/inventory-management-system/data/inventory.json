@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "80ef8c0b-0d65-41d3-8827-49b51d31238a",
+      "name": "Dulux Cat dasar  Ar interior 1050N 1 pail",
+      "size": "1 pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/80ef8c0b-0d65-41d3-8827-49b51d31238a-1798008294390.jpeg",
+      "created_at": "2026-12-23T06:44:55.431Z",
+      "updated_at": "2026-12-23T06:44:55.431Z"
+    },
+    {
       "id": "18b08053-8dc3-49d0-a7ae-9e2eec3fb7e0",
       "name": "Jotun  Essence Esay wipe 1 pail",
       "size": "1 pail",
@@ -9125,6 +9137,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "0c4a117c-c03f-4344-b043-3e5a670e7a6e",
+      "item_id": "80ef8c0b-0d65-41d3-8827-49b51d31238a",
+      "item_name": "Dulux Cat dasar  Ar interior 1050N 1 pail",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:44:55.431Z"
+    },
     {
       "id": "c73cedd6-476a-4f56-b140-8297e797a67d",
       "item_id": "18b08053-8dc3-49d0-a7ae-9e2eec3fb7e0",
