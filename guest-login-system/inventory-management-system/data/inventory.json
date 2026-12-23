@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "02795558-5f59-4f68-a08c-edcaf0864f72",
+      "name": "Dulux pentalite Antibac base T922AV AB",
+      "size": "⅓ pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/02795558-5f59-4f68-a08c-edcaf0864f72-1798007554037.jpeg",
+      "created_at": "2026-12-23T06:32:35.258Z",
+      "updated_at": "2026-12-23T06:32:35.258Z"
+    },
+    {
       "id": "4aee1525-46b6-450b-b7a8-c5ab9f3edb96",
       "name": "Pail cat ini adalah Puffin Art Stone (kemasan 20 Kg Set), cat dekoratif bertekstur nuansa batu alam dari merek Puffin Paint.",
       "size": "1kg",
@@ -9029,6 +9041,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "89bc7e2d-1222-4a0b-946e-a1f9a456497e",
+      "item_id": "02795558-5f59-4f68-a08c-edcaf0864f72",
+      "item_name": "Dulux pentalite Antibac base T922AV AB",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:32:35.258Z"
+    },
     {
       "id": "b9e389dd-7f91-4e9b-a76a-b0ae07972f83",
       "item_id": "4aee1525-46b6-450b-b7a8-c5ab9f3edb96",
