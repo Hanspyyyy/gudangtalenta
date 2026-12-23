@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "0ef1fd2d-6d54-4410-b7ed-0675da7ed020",
+      "name": "Flintkote",
+      "size": "1 pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/0ef1fd2d-6d54-4410-b7ed-0675da7ed020-1798008004760.jpeg",
+      "created_at": "2026-12-23T06:40:06.033Z",
+      "updated_at": "2026-12-23T06:40:06.033Z"
+    },
+    {
       "id": "f0816d2e-ad60-42b3-bedf-ddd465ea54a7",
       "name": "Mowilex  yr-73041",
       "size": "⅓ pail",
@@ -9089,6 +9101,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "bee94b2e-fc37-4775-b015-7850931cc53c",
+      "item_id": "0ef1fd2d-6d54-4410-b7ed-0675da7ed020",
+      "item_name": "Flintkote",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:40:06.033Z"
+    },
     {
       "id": "e07f111e-9477-4edc-9abe-d5d5ade4156f",
       "item_id": "f0816d2e-ad60-42b3-bedf-ddd465ea54a7",
