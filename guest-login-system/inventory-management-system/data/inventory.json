@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "8cb3af35-2332-4989-93cb-005805e54fa0",
+      "name": "Ligh grey Pupin ½ pail",
+      "size": "½",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/8cb3af35-2332-4989-93cb-005805e54fa0-1798008441919.jpeg",
+      "created_at": "2026-12-23T06:47:23.144Z",
+      "updated_at": "2026-12-23T06:47:23.144Z"
+    },
+    {
       "id": "e6a81b94-6298-4aa4-9573-133248fe1eac",
       "name": "Dulux easyclean Evening blush  1 pail",
       "size": "1 pail",
@@ -9173,6 +9185,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "dc666f07-e186-491c-b24e-94a71ea2bf09",
+      "item_id": "8cb3af35-2332-4989-93cb-005805e54fa0",
+      "item_name": "Ligh grey Pupin ½ pail",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:47:23.144Z"
+    },
     {
       "id": "a25d6e54-502a-4e00-a634-fe1ea96c40d6",
       "item_id": "e6a81b94-6298-4aa4-9573-133248fe1eac",
