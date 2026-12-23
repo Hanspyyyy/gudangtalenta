@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "8d79875e-75ee-40ec-a374-3a4fc6249574",
+      "name": "Nippon paint vinilex  1 pail putih",
+      "size": "1pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/8d79875e-75ee-40ec-a374-3a4fc6249574-1798008550617.jpeg",
+      "created_at": "2026-12-23T06:49:11.759Z",
+      "updated_at": "2026-12-23T06:49:11.759Z"
+    },
+    {
       "id": "dfc9c4b8-1108-40f7-b63f-3035b15b0dc0",
       "name": "Vinilex  2409193984 t33 1 pail",
       "size": "1 pail",
@@ -9197,6 +9209,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "9ed24b22-4052-49de-9a78-63a0275f34ea",
+      "item_id": "8d79875e-75ee-40ec-a374-3a4fc6249574",
+      "item_name": "Nippon paint vinilex  1 pail putih",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:49:11.759Z"
+    },
     {
       "id": "ec484905-7e64-4d50-9b3b-750fd3824717",
       "item_id": "dfc9c4b8-1108-40f7-b63f-3035b15b0dc0",
