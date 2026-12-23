@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "6c4de7e8-be59-4d4c-b63a-829354677c49",
+      "name": "Tong cat kosong",
+      "size": "1 pail",
+      "category": "CAT",
+      "warehouse": "Gudang 1",
+      "rack": "Sepatan 1A",
+      "stock": 11,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/6c4de7e8-be59-4d4c-b63a-829354677c49-1798010257660.jpeg",
+      "created_at": "2026-12-23T07:17:38.764Z",
+      "updated_at": "2026-12-23T07:17:38.764Z"
+    },
+    {
       "id": "daa59017-70cf-46cc-9590-7848482226c5",
       "name": "Cat kaleng item",
       "size": "⅓ pail",
@@ -9233,6 +9245,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "2ba2f883-d242-456b-8856-7bc83f530e28",
+      "item_id": "6c4de7e8-be59-4d4c-b63a-829354677c49",
+      "item_name": "Tong cat kosong",
+      "action": "ADD_ITEM",
+      "quantity": 11,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-12-23T07:17:38.765Z"
+    },
     {
       "id": "afa1fe8e-4e61-4083-9b3d-ec127905cbfc",
       "item_id": "daa59017-70cf-46cc-9590-7848482226c5",
