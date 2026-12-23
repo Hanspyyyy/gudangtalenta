@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "dfc9c4b8-1108-40f7-b63f-3035b15b0dc0",
+      "name": "Vinilex  2409193984 t33 1 pail",
+      "size": "1 pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/dfc9c4b8-1108-40f7-b63f-3035b15b0dc0-1798008482287.jpeg",
+      "created_at": "2026-12-23T06:48:03.439Z",
+      "updated_at": "2026-12-23T06:48:03.439Z"
+    },
+    {
       "id": "8cb3af35-2332-4989-93cb-005805e54fa0",
       "name": "Ligh grey Pupin ½ pail",
       "size": "½",
@@ -9185,6 +9197,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "ec484905-7e64-4d50-9b3b-750fd3824717",
+      "item_id": "dfc9c4b8-1108-40f7-b63f-3035b15b0dc0",
+      "item_name": "Vinilex  2409193984 t33 1 pail",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:48:03.440Z"
+    },
     {
       "id": "dc666f07-e186-491c-b24e-94a71ea2bf09",
       "item_id": "8cb3af35-2332-4989-93cb-005805e54fa0",
