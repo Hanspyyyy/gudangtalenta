@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "72360eac-56b4-4e41-bf88-94e084c4a6a6",
+      "name": "Dulux atnti base brililian white ¼ pail",
+      "size": "¼ pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/72360eac-56b4-4e41-bf88-94e084c4a6a6-1798007848685.jpeg",
+      "created_at": "2026-12-23T06:37:30.016Z",
+      "updated_at": "2026-12-23T06:37:30.016Z"
+    },
+    {
       "id": "1bf51c84-5eef-4bbd-9a88-3e3080c493f5",
       "name": "Anti bac base brililian white",
       "size": "¼ pail",
@@ -9053,6 +9065,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "0f98600e-ae56-4071-9e7a-aac602a8d330",
+      "item_id": "72360eac-56b4-4e41-bf88-94e084c4a6a6",
+      "item_name": "Dulux atnti base brililian white ¼ pail",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:37:30.016Z"
+    },
     {
       "id": "bdcb9c0d-cfea-4dc7-ac18-06a15a0cb19c",
       "item_id": "1bf51c84-5eef-4bbd-9a88-3e3080c493f5",
