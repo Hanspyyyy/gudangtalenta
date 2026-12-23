@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "7be19628-7fa7-46dc-a6d3-ae37b7b74821",
+      "name": "Putih ¼",
+      "size": "¼4",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/7be19628-7fa7-46dc-a6d3-ae37b7b74821-1798008335293.jpeg",
+      "created_at": "2026-12-23T06:45:36.625Z",
+      "updated_at": "2026-12-23T06:45:36.625Z"
+    },
+    {
       "id": "80ef8c0b-0d65-41d3-8827-49b51d31238a",
       "name": "Dulux Cat dasar  Ar interior 1050N 1 pail",
       "size": "1 pail",
@@ -9137,6 +9149,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "c329e7ea-52e9-46a2-8e24-a34730104bec",
+      "item_id": "7be19628-7fa7-46dc-a6d3-ae37b7b74821",
+      "item_name": "Putih ¼",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:45:36.625Z"
+    },
     {
       "id": "0c4a117c-c03f-4344-b043-3e5a670e7a6e",
       "item_id": "80ef8c0b-0d65-41d3-8827-49b51d31238a",
