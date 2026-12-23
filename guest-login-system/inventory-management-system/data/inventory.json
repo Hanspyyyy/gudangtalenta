@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "1bf51c84-5eef-4bbd-9a88-3e3080c493f5",
+      "name": "Anti bac base brililian white",
+      "size": "¼ pail",
+      "category": "CAT",
+      "warehouse": "Gudang Sepatan",
+      "rack": "Sepatan 1A",
+      "stock": 1,
+      "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/1bf51c84-5eef-4bbd-9a88-3e3080c493f5-1798007782341.jpeg",
+      "created_at": "2026-12-23T06:36:23.375Z",
+      "updated_at": "2026-12-23T06:36:23.375Z"
+    },
+    {
       "id": "02795558-5f59-4f68-a08c-edcaf0864f72",
       "name": "Dulux pentalite Antibac base T922AV AB",
       "size": "⅓ pail",
@@ -9041,6 +9053,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "bdcb9c0d-cfea-4dc7-ac18-06a15a0cb19c",
+      "item_id": "1bf51c84-5eef-4bbd-9a88-3e3080c493f5",
+      "item_name": "Anti bac base brililian white",
+      "action": "ADD_ITEM",
+      "quantity": 1,
+      "warehouse": "Gudang Sepatan",
+      "timestamp": "2026-12-23T06:36:23.375Z"
+    },
     {
       "id": "89bc7e2d-1222-4a0b-946e-a1f9a456497e",
       "item_id": "02795558-5f59-4f68-a08c-edcaf0864f72",
