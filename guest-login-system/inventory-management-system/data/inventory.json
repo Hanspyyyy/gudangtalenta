@@ -6187,10 +6187,10 @@
       "category": "Mesin",
       "warehouse": "Gudang 1",
       "rack": "1A",
-      "stock": 1,
+      "stock": 0,
       "photo_url": "https://cdn.jsdelivr.net/gh/Hanspyyyy/gudangtalenta@main/guest-login-system/inventory-management-system/public/inventory-photos/6d8f132a-f89c-4da7-a2c3-d2f72797c60c-1792651509207.jpeg",
       "created_at": "2026-10-22T06:45:10.157Z",
-      "updated_at": "2026-10-22T06:45:10.157Z"
+      "updated_at": "2026-12-24T09:30:01.952Z"
     },
     {
       "id": "2c982416-c3c8-4699-b258-edc37df319a7",
@@ -9245,6 +9245,15 @@
     }
   ],
   "activity": [
+    {
+      "id": "987a7722-f24a-4d94-ac3c-42a7358832a8",
+      "item_id": "6d8f132a-f89c-4da7-a2c3-d2f72797c60c",
+      "item_name": "bor besar",
+      "action": "STOCK_OUT",
+      "quantity": 1,
+      "warehouse": "Gudang 1",
+      "timestamp": "2026-12-24T09:30:01.952Z"
+    },
     {
       "id": "2ba2f883-d242-456b-8856-7bc83f530e28",
       "item_id": "6c4de7e8-be59-4d4c-b63a-829354677c49",
